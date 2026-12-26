@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Void Privacy Policy</title>
+<meta name="description" content="What Void stores, who can see it, and for how long.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><nav><a href="index.html">Void</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Support</a></nav></header>
+<main>
+<h1>Privacy Policy</h1>
+<p class="dim">In effect from 26 December 2026. It covers the Void apps for iPhone, iPad and Android, and the relay server they use.</p>
+<div class="card">
+<p><strong>In short.</strong> Void has no accounts, ads, analytics or tracking. We never ask for your name, phone number or email. Your messages, files and calls are end-to-end encrypted, so we cannot read or hear them. If you choose to let Apple wake Void when it is closed, our server keeps a push token for your phone.</p>
+</div>
+<p>“We” means the developer of Void, shown as the seller on Void's App Store page. We are responsible for the data described here. Contact: <a href="mailto:taysirofficial@gmail.com">taysirofficial@gmail.com</a>.</p>
+
+<h2>What stays on your phone</h2>
+<p>Your identity keys, contacts, messages, files, profile photo and settings are kept on your phone. Apart from a few settings, such as the theme, they are stored encrypted. We have no copy, and cannot recover them for you.</p>
+<p>By default messages are deleted after 30 days. You can change this under Security, or set a shorter timer for a chat. You can also make a recovery file. It is locked with a passphrase only you know, and Void never uploads it.</p>
+
+<h2>What our relay server handles</h2>
+<p>Messages wait on a server, called the relay, until the other phone collects them. Phones reach it only over Tor, which hides your IP address from it.</p>
+<div class="scroll"><table>
+<tr><th>What</th><th>What we can see</th><th>Kept for</th></tr>
+<tr><td>Sealed messages, including invitations and the setup of calls</td><td>Pieces of equal size in mailboxes with random-looking numbers, and when they arrive. Not the content, sender or recipient. Many are decoys</td><td>Until collected, at most 14 days</td></tr>
+<tr><td>Sealed photos, videos, files, voice messages and profile photos</td><td>Encrypted data and its approximate size</td><td>At most 7 days</td></tr>
+<tr><td>Push tokens, only if you turn on waking through Apple (iPhone)</td><td>A token for your phone, and which mailboxes belong to it</td><td>In memory only, until you turn it off, or at most 8 days after your phone last renewed it</td></tr>
+</table></div>
+<p>The relay keeps no log of who connects or which mailboxes are used. Calls go between the phones over Tor and do not pass through the relay.</p>
+
+<h2>What your contacts can see</h2>
+<p>The people you talk to see what you send them, including your profile photo and the name you put on an invitation. They can see when a message was delivered, and when you have read it unless you turn read receipts off. During a call they can tell you are online. In a group, members see each other's messages.</p>
+
+<h2>Waking through Apple</h2>
+<p>This is off unless you turn it on, and exists only on iPhone and iPad. When something arrives, the relay asks Apple's push service to wake your phone. Apple then knows that your phone was woken and when. The notification says only “New message” or that there is a call. It never contains a name or a message. Void for Android uses no push service.</p>
+
+<h2>Permissions</h2>
+<ul>
+<li><strong>Camera:</strong> to scan invitation codes, for video calls, and to take photos and videos you send.</li>
+<li><strong>Microphone:</strong> for calls, voice messages and the sound of videos you record.</li>
+<li><strong>Photos and contacts:</strong> your phone's own picker gives Void only the item you choose. Void does not read your photo library or address book.</li>
+<li><strong>Face ID, Touch ID or fingerprint:</strong> handled by your phone. Void never receives your biometric data.</li>
+<li><strong>Notifications:</strong> to tell you about messages and calls.</li>
+</ul>
+
+<h2>Other companies involved</h2>
+<ul>
+<li><strong>Railway</strong> hosts the relay, in the United States. It stores the sealed data described above for us.</li>
+<li><strong>Apple</strong> distributes the iPhone app and, if you turn it on, delivers the wake-ups. If you agreed to share analytics with app developers in your phone's settings, or use TestFlight, Apple may send us crash reports and usage figures.</li>
+<li><strong>GitHub</strong> hosts these pages and the Android download, and may log visits to them.</li>
+</ul>
+<p>We do not sell data, or share it for advertising.</p>
+
+<h2>When you write to us</h2>
+<p>If you email us, we receive your address and what you write. We use it to answer you, and delete it when it is no longer needed.</p>
+
+<h2>Requests from authorities</h2>
+<p>We may have to comply with a valid legal order. We can only hand over what we have, which is described above. We do not hold the keys to your messages.</p>
+
+<h2>Your choices and rights</h2>
+<p>Because there is no account, deleting the app deletes your data from your phone. Anything still on the relay expires by itself within the times above. Turning off waking through Apple removes your push token.</p>
+<p>Depending on where you live, you may have the right to see, correct, delete or object to the use of data about you, and to complain to your data protection authority. Write to us and we will help. We usually cannot tell which sealed data is yours, because nothing on the relay names you. Where European law applies, we handle relay data to provide the service you ask for, push tokens with your consent, and limits against misuse in our legitimate interest in keeping the service running.</p>
+
+<h2>Children</h2>
+<p>Void is not for children under 13, or under the higher age your country sets for using such a service without a parent's consent.</p>
+
+<h2>Security</h2>
+<p>We work to protect this data, but no system is perfect, and Void has not had an independent security audit. Void cannot protect a phone that someone else controls.</p>
+
+<h2>Changes</h2>
+<p>If we change this policy, we will update this page and its date. If a change matters to how your data is handled, we will also say so in the app's release notes.</p>
+</main>
+<footer>Void is a private messenger for iPhone and Android.</footer>
+</body>
+</html>
